@@ -1,0 +1,71 @@
+# ============================
+# Python
+# ============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.joblib
+*.log
+
+# Virtual environment
+venv/
+env/
+ENV/
+*.env
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# ============================
+# Jupyter Notebook
+# ============================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ============================
+# Data Files
+# (Keep raw and processed data optional)
+# Uncomment if you DON'T want to push data:
+# data/*.csv
+# data/*.xlsx
+
+# If you want to ignore only large data auto-generated:
+data/clean_orders.csv
+dashboard/*.csv
+
+# ============================
+# Models & Artifacts
+# ============================
+models/
+artifacts/
+*.h5
+*.pt
+
+# ============================
+# OS Files
+# ============================
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# ============================
+# Logs & Temp
+# ============================
+*.tmp
+*.temp
+*.cache
+*.swp
+*.bak
+*.log
+
+# ============================
+# Jupyter
+# ============================
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
