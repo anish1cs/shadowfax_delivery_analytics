@@ -19,38 +19,8 @@ Perform SQL + Python-based data cleaning, feature engineering, and modeling
 
 Build a portfolio-ready project aligned with Shadowfax job expectations
 
-📁 Project Structure
-shadowfax_delivery_analytics/
-│── data/
-│   ├── orders.csv
-│   ├── riders.csv
-│   ├── zones.csv
-│   ├── weather.csv
-│   └── clean_orders.csv
-│
-│── notebooks/
-│   ├── 01_data_cleaning.ipynb
-│   ├── 02_cost_analysis.ipynb
-│   └── 03_sla_prediction.ipynb
-│
-│── models/
-│   └── best_model.pkl
-│
-│── artifacts/
-│   ├── confusion_matrix.csv
-│   └── test_predictions.csv
-│
-│── dashboard/
-│   ├── zone_cost_summary.csv
-│
-│── sql/
-│   ├── 01_exploration.sql
-│   ├── 02_cost_analysis.sql
-│   ├── 03_sla_analysis.sql
-│   ├── 04_rider_analysis.sql
-│   └── 05_weather_traffic.sql
-│
-└── README.md
+
+![📁 Project Structure](screenshots/p_s.png)
 
 🔧 Tech Stack
 Languages
@@ -243,7 +213,6 @@ Open the notebooks in order:
 
 03_sla_prediction.ipynb
 
-📌 Screenshots (Add Yours Here)
 ![Cost Distribution](screenshots/cost_dist.jpg)
 ![Zone Cost](screenshots/zone_cost.jpg)
 ![Feature Importance](screenshots/feature_importance.jpg)
